@@ -1,0 +1,25 @@
+# Python environments
+.venv/
+venv/
+backend/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# Editor
+.vscode/
+
+# System
+.DS_Store
